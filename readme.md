@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/assets/readme-header.jpg" alt="SunnyGeorgiaBlog header" width="100%"></p>
+
 # SunnyGeorgia blog (Laravel 8)
 
 ## Requirements:
